@@ -1,4 +1,5 @@
-import { Location, WeeklyPredictions, Prediction } from "./types";
+import type { WeeklyPredictions, Prediction, Location } from "./types";
+import { cities } from "./cities";
 
 export function formatPredictions(data: JSON, location: Location): WeeklyPredictions {
     const weeklyPredictions: WeeklyPredictions = {
@@ -29,4 +30,12 @@ export function formatPredictions(data: JSON, location: Location): WeeklyPredict
     }
 
     return weeklyPredictions;
+}
+
+export function citySlug(name: string): string {
+    return name.toLowerCase().trim().replace(/\s+/g, "-");
+}
+
+export function formatLocation(slug: string): Location | null {
+    return cities.find(city => citySlug(city.name) === citySlug(slug)) ?? null;
 }

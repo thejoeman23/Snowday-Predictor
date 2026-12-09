@@ -1,0 +1,346 @@
+﻿city,lat,lon,timezone
+Toronto,43.7417,-79.3733,America/Toronto
+Magnetawan,45.6667,-79.6333,America/Toronto
+Chatsworth,44.38,-80.87,America/Toronto
+Athens,44.625,-75.95,America/Toronto
+Prince,46.5333,-84.5,America/Toronto
+Ottawa,45.4247,-75.695,America/Toronto
+Assiginack,45.7333,-81.8,America/Toronto
+Papineau-Cameron,46.3,-78.7333,America/Toronto
+Hamilton,43.2567,-79.8692,America/Toronto
+Mississauga,43.6,-79.65,America/Toronto
+Brampton,43.6833,-79.7667,America/Toronto
+Plantagenet,45.5321,-74.9956,America/Toronto
+Kitchener,43.4186,-80.4728,America/Toronto
+Schreiber,48.8167,-87.2667,America/Toronto
+Beachburg,45.7303,-76.8559,America/Toronto
+London,42.9836,-81.2497,America/Toronto
+Sioux Narrows-Nestor Falls,49.4,-94.08,America/Winnipeg
+Markham,43.8767,-79.2633,America/Toronto
+Oshawa,43.9,-78.85,America/Toronto
+Vaughan,43.8333,-79.5,America/Toronto
+Windsor,42.2833,-83,America/Toronto
+South Algonquin,45.4967,-78.0239,America/Toronto
+McKellar,45.4833,-79.85,America/Toronto
+South River,45.8417,-79.375,America/Toronto
+Cobalt,47.4,-79.6833,America/Toronto
+St. Catharines,43.1833,-79.2333,America/Toronto
+Tara,44.4793,-81.1445,America/Toronto
+Oakville,43.45,-79.6833,America/Toronto
+Laird,46.3833,-84.0667,America/Toronto
+Richmond Hill,43.8667,-79.4333,America/Toronto
+Burlington,43.3167,-79.8,America/Toronto
+Carling,45.4333,-80.2167,America/Toronto
+Hensall,43.4345,-81.504,America/Toronto
+Sagamok,46.1529,-82.2072,America/Toronto
+Sudbury,46.49,-81.01,America/Toronto
+Barrie,44.3711,-79.6769,America/Toronto
+Hillsburgh,43.7914,-80.1354,America/Toronto
+Armstrong,47.7083,-79.825,America/Toronto
+Ignace,49.4167,-91.6667,America/Winnipeg
+Claremont,43.9741,-79.1316,America/Toronto
+Guelph,43.55,-80.25,America/Toronto
+Moonbeam,49.35,-82.15,America/Toronto
+Whitby,43.8833,-78.9417,America/Toronto
+Cambridge,43.3972,-80.3114,America/Toronto
+Milton,43.5083,-79.8833,America/Toronto
+Ajax,43.8583,-79.0364,America/Toronto
+Waterloo,43.4667,-80.5167,America/Toronto
+St. Joseph,46.2667,-84,America/Toronto
+Conestogo,43.5441,-80.4997,America/Toronto
+Thessalon,46.25,-83.55,America/Toronto
+Chisholm,46.1,-79.2333,America/Toronto
+Thunder Bay,48.3822,-89.2461,America/Toronto
+Smooth Rock Falls,49.2833,-81.6333,America/Toronto
+Emo,48.6333,-93.8333,America/Winnipeg
+Brantford,43.1667,-80.25,America/Toronto
+Chatham,42.4229,-82.1324,America/Toronto
+Clarington,43.935,-78.6083,America/Toronto
+St.-Charles,46.3422,-80.4497,America/Toronto
+Bayfield,43.5615,-81.6983,America/Toronto
+Pickering,43.8354,-79.089,America/Toronto
+Faraday,45,-77.9167,America/Toronto
+Armour,45.6289,-79.3436,America/Toronto
+Lappe,48.5693,-89.3573,America/Toronto
+Niagara Falls,43.06,-79.1067,America/Toronto
+Strong,45.75,-79.4,America/Toronto
+Englehart,47.8167,-79.8667,America/Toronto
+Moosonee,51.2722,-80.6431,America/Toronto
+"Brudenell, Lyndoch and Raglan",45.3167,-77.4,America/Toronto
+Newmarket,44.05,-79.4667,America/Toronto
+"Macdonald, Meredith and Aberdeen Additional",46.4833,-84.0667,America/Toronto
+Peterborough,44.3,-78.3167,America/Toronto
+Terrace Bay,48.8,-87.1,America/Toronto
+Kawartha Lakes,44.35,-78.75,America/Toronto
+Burford,43.1036,-80.424,America/Toronto
+Nipigon,49.0153,-88.2683,America/Toronto
+Caledon,43.8667,-79.8667,America/Toronto
+Huron Shores,46.2833,-83.2,America/Toronto
+Belleville,44.1667,-77.3833,America/Toronto
+Nipissing,46.05,-79.55,America/Toronto
+Sarnia,42.9994,-82.3089,America/Toronto
+Deseronto,44.2,-77.05,America/Toronto
+Sault Ste. Marie,46.5333,-84.35,America/Toronto
+Komoka,42.958,-81.4001,America/Toronto
+Welland,42.9833,-79.2333,America/Toronto
+North Frontenac,44.95,-76.9,America/Toronto
+Point Edward,42.9931,-82.4083,America/Detroit
+Frontenac Islands,44.2,-76.3833,America/Toronto
+Wellington,43.9579,-77.3534,America/Toronto
+Manitouwadge,49.1333,-85.8333,America/Toronto
+Halton Hills,43.63,-79.95,America/Toronto
+Aurora,44,-79.4667,America/Toronto
+Chapleau,47.8333,-83.4,America/Toronto
+Dawn-Euphemia,42.7,-82.0167,America/Toronto
+Mattawa,46.3167,-78.7,America/Toronto
+Madoc,44.5833,-77.5167,America/Toronto
+Central Manitoulin,45.7167,-82.2,America/Toronto
+Bonfield,46.2167,-79.1333,America/Toronto
+Neebing,48.1833,-89.4667,America/Toronto
+North Bay,46.3,-79.45,America/Toronto
+Addington Highlands,45,-77.25,America/Toronto
+Algonquin Highlands,45.4,-78.75,America/Toronto
+Alvinston,42.8489,-81.9049,America/Toronto
+"Killaloe, Hagarty and Richards",45.6,-77.5,America/Toronto
+Stouffville,43.9667,-79.25,America/Toronto
+Black River-Matheson,48.5333,-80.4667,America/Toronto
+Perry,45.5,-79.2833,America/Toronto
+North Kawartha,44.75,-78.1,America/Toronto
+Georgian Bay,44.9833,-79.8167,America/Toronto
+Greater Madawaska,45.2722,-76.8589,America/Toronto
+Cornwall,45.0275,-74.74,America/Toronto
+East Garafraxa,43.85,-80.25,America/Toronto
+Georgina,44.3,-79.4333,America/Toronto
+Woodstock,43.1306,-80.7467,America/Toronto
+French River / Rivière des Français,46.1667,-80.5,America/Toronto
+Quinte West,44.1833,-77.5667,America/Toronto
+St. Thomas,42.775,-81.1833,America/Toronto
+McDougall,45.45,-80.0167,America/Toronto
+Northeastern Manitoulin and the Islands,45.9667,-81.9333,America/Toronto
+New Tecumseth,44.0833,-79.75,America/Toronto
+Innisfil,44.3,-79.5833,America/Toronto
+Markstay,46.4912,-80.4717,America/Toronto
+Bradford West Gwillimbury,44.1333,-79.6333,America/Toronto
+Atikokan,48.75,-91.6167,America/Atikokan
+Enniskillen,42.8167,-82.125,America/Toronto
+Horton,45.5,-76.6667,America/Toronto
+Wawa,47.9931,-84.7736,America/Toronto
+Timmins,48.4667,-81.3333,America/Toronto
+Lakeshore,42.2399,-82.6511,America/Toronto
+Brant,43.1167,-80.3667,America/Toronto
+North Algona Wilberforce,45.6167,-77.2,America/Toronto
+Admaston/Bromley,45.5292,-76.8969,America/Toronto
+Grand Valley,43.95,-80.3667,America/Toronto
+Laurentian Hills,46.1333,-77.55,America/Toronto
+Melancthon,44.15,-80.2667,America/Toronto
+Adelaide-Metcalfe,42.95,-81.7,America/Toronto
+Leamington,42.0667,-82.5833,America/Toronto
+East Gwillimbury,44.1333,-79.4167,America/Toronto
+Merrickville,44.8539,-75.8269,America/Toronto
+Orangeville,43.9167,-80.1167,America/Toronto
+Lake of Bays,45.3043,-79.018,America/Toronto
+Sables-Spanish Rivers,46.2333,-82,America/Toronto
+Shuniah,48.5833,-88.8333,America/Toronto
+Marathon,48.75,-86.3667,America/Toronto
+Orillia,44.6,-79.4167,America/Toronto
+Stratford,43.3708,-80.9819,America/Toronto
+Fort Erie,42.9167,-79.0167,America/Toronto
+East Hawkesbury,45.5167,-74.4667,America/Toronto
+LaSalle,42.2167,-83.0667,America/Toronto
+Highlands East,44.9667,-78.25,America/Toronto
+Powassan,46.0825,-79.3619,America/Toronto
+Blind River,46.1833,-82.95,America/Toronto
+Mulmur,44.1917,-80.1083,America/Toronto
+Centre Wellington,43.7,-80.3667,America/Toronto
+Morris-Turnberry,43.85,-81.25,America/Toronto
+Bonnechere Valley,45.5333,-77.1,America/Toronto
+Warwick,43,-81.8917,America/Toronto
+Montague,44.9667,-75.9667,America/Toronto
+Perth South,43.3,-81.15,America/Toronto
+Grimsby,43.2,-79.55,America/Toronto
+Dutton/Dunwich,42.6667,-81.5,America/Toronto
+Howick,43.9,-81.07,America/Toronto
+Bancroft,45.05,-77.85,America/Toronto
+Marmora and Lake,44.6425,-77.7372,America/Toronto
+King,44.0463,-79.6044,America/Toronto
+Amaranth,43.9833,-80.2333,America/Toronto
+Callander,46.1781,-79.4125,America/Toronto
+Casselman,45.3,-75.0833,America/Toronto
+Woolwich,43.5667,-80.4833,America/Toronto
+Northern Bruce Peninsula,45.08,-81.38,America/Toronto
+Clarence-Rockland,45.4833,-75.2,America/Toronto
+Prescott,44.7167,-75.5167,America/Toronto
+Hastings Highlands,45.2333,-77.9333,America/Toronto
+Midland,44.75,-79.8833,America/Toronto
+Red Lake,51.0333,-93.8333,America/Winnipeg
+Lincoln,43.13,-79.43,America/Toronto
+Asphodel-Norwood,44.3531,-78.0183,America/Toronto
+Wasaga Beach,44.5206,-80.0167,America/Toronto
+Collingwood,44.5,-80.2167,America/Toronto
+Deep River,46.1,-77.4917,America/Toronto
+Madawaska Valley,45.5,-77.6667,America/Toronto
+Seguin,45.2882,-79.8116,America/Toronto
+Central Frontenac,44.7167,-76.8,America/Toronto
+Strathroy-Caradoc,42.9575,-81.6167,America/Toronto
+Havelock-Belmont-Methuen,44.5667,-77.9,America/Toronto
+Thorold,43.1167,-79.2,America/Toronto
+Iroquois Falls,48.7667,-80.6667,America/Toronto
+Amherstburg,42.1,-83.0833,America/Toronto
+Tyendinaga,44.3,-77.2,America/Toronto
+Tecumseh,42.2431,-82.9256,America/Toronto
+Greenstone,50,-86.7333,America/Toronto
+Essa,44.25,-79.7833,America/Toronto
+Lucan Biddulph,43.2,-81.3833,America/Toronto
+Centre Hastings,44.4167,-77.4417,America/Toronto
+Southwold,42.75,-81.3167,America/Toronto
+North Huron,43.83,-81.42,America/Toronto
+Owen Sound,44.5667,-80.9333,America/Toronto
+Brockville,44.5833,-75.6833,America/Toronto
+East Ferris,46.2667,-79.3,America/Toronto
+Kingsville,42.1,-82.7167,America/Toronto
+West Elgin,42.5833,-81.6667,America/Toronto
+Springwater,44.4333,-79.7333,America/Toronto
+Scugog,44.09,-78.936,America/Toronto
+Uxbridge,44.1167,-79.1333,America/Toronto
+Espanola,46.25,-81.7667,America/Toronto
+Wilmot,43.4,-80.65,America/Toronto
+Essex,42.0833,-82.9,America/Toronto
+Stirling-Rawdon,44.3667,-77.5917,America/Toronto
+Oro-Medonte,44.5667,-79.5833,America/Toronto
+Breslau,43.4816,-80.408,America/Toronto
+Hearst,49.6869,-83.6544,America/Toronto
+Sioux Lookout,50.1,-91.9167,America/Winnipeg
+Cochrane,49.0667,-81.0167,America/Toronto
+Cobourg,43.9667,-78.1667,America/Toronto
+Lanark Highlands,45.088,-76.517,America/Toronto
+Gananoque,44.33,-76.17,America/Toronto
+South Frontenac,44.5081,-76.4939,America/Toronto
+Trent Lakes,44.6667,-78.4333,America/Toronto
+Port Colborne,42.8833,-79.25,America/Toronto
+Ashfield-Colborne-Wawanosh,43.8667,-81.6,America/Toronto
+Huntsville,45.3333,-79.2167,America/Toronto
+South Bruce,44.0333,-81.2,America/Toronto
+Tay Valley,44.8667,-76.3833,America/Toronto
+Front of Yonge,44.5333,-75.8667,America/Toronto
+Russell,45.2569,-75.3583,America/Toronto
+Southwest Middlesex,42.75,-81.7,America/Toronto
+Petrolia,42.8833,-82.1417,America/Toronto
+Oliver Paipoonge,48.39,-89.52,America/Toronto
+Tweed,44.6,-77.3333,America/Toronto
+Hindon Hill,44.9333,-78.7333,America/Toronto
+Dysart et al,45.2042,-78.4047,America/Toronto
+North Middlesex,43.15,-81.6333,America/Toronto
+Cramahe,44.0833,-77.8833,America/Toronto
+Niagara-on-the-Lake,43.2553,-79.0717,America/New_York
+Perth,44.9,-76.25,America/Toronto
+Middlesex Centre,43.05,-81.45,America/Toronto
+Muskoka Falls,45.1264,-79.558,America/Toronto
+Parry Sound,45.3333,-80.0333,America/Toronto
+Selwyn,44.4167,-78.3333,America/Toronto
+Tillsonburg,42.8667,-80.7333,America/Toronto
+Pelham,43.0333,-79.3333,America/Toronto
+Petawawa,45.9,-77.2833,America/Toronto
+Arran-Elderslie,44.4,-81.2,America/Toronto
+Alnwick/Haldimand,44.0833,-78.0333,America/Toronto
+North Grenville,44.9667,-75.65,America/Toronto
+Loyalist,44.25,-76.75,America/Toronto
+North Stormont,45.2167,-75,America/Toronto
+Wainfleet,42.925,-79.375,America/Toronto
+Edwardsburgh/Cardinal,44.8333,-75.5,America/Toronto
+Whitewater Region,45.7167,-76.8333,America/Toronto
+The Blue Mountains,44.4833,-80.3833,America/Toronto
+Huron-Kinloss,44.05,-81.5333,America/Toronto
+Otonabee-South Monaghan,44.2333,-78.2333,America/Toronto
+Port Hope,43.95,-78.3,America/Toronto
+East Zorra-Tavistock,43.2333,-80.7833,America/Toronto
+Bluewater,43.45,-81.6,America/Toronto
+Southgate,44.1,-80.5833,America/Toronto
+St. Marys,43.2583,-81.1333,America/Toronto
+Pembroke,45.8167,-77.1,America/Toronto
+Augusta,44.7511,-75.6003,America/Toronto
+Bayham,42.7333,-80.7833,America/Toronto
+Blandford-Blenheim,43.2333,-80.6,America/Toronto
+Central Huron,43.63,-81.57,America/Toronto
+Bracebridge,45.0333,-79.3,America/Toronto
+McNab/Braeside,45.45,-76.5,America/Toronto
+Douro-Dummer,44.45,-78.1,America/Toronto
+South-West Oxford,42.95,-80.8,America/Toronto
+Greater Napanee,44.25,-76.95,America/Toronto
+Stone Mills,44.45,-76.9167,America/Toronto
+Goderich,43.7333,-81.7,America/Toronto
+Fort Frances,48.6167,-93.4,America/Winnipeg
+Dryden,49.7833,-92.8333,America/Winnipeg
+Hanover,44.15,-81.0333,America/Toronto
+Drummond/North Elmsley,44.9667,-76.2,America/Toronto
+Puslinch,43.45,-80.1667,America/Toronto
+Aylmer,42.7667,-80.9833,America/Toronto
+Kenora,49.7667,-94.4833,America/Winnipeg
+Kirkland Lake,48.15,-80.0333,America/Toronto
+Zorra,43.15,-80.95,America/Toronto
+Kapuskasing,49.4167,-82.4333,America/Toronto
+Plympton-Wyoming,43.0167,-82.0833,America/Toronto
+Renfrew,45.4717,-76.6831,America/Toronto
+Mississippi Mills,45.2167,-76.2,America/Toronto
+St. Clair,42.7833,-82.35,America/Toronto
+South Bruce Peninsula,44.7333,-81.2,America/Toronto
+Minto,43.9167,-80.8667,America/Toronto
+West Lincoln,43.0667,-79.5667,America/Toronto
+Champlain,45.5333,-74.65,America/Toronto
+West Nipissing / Nipissing Ouest,46.3667,-79.9167,America/Toronto
+West Perth,43.47,-81.2,America/Toronto
+Shelburne,44.0833,-80.2,America/Toronto
+Clearview,44.3981,-80.0742,America/Toronto
+Beckwith,45.0833,-76.0667,America/Toronto
+Huron East,43.63,-81.28,America/Toronto
+Malahide,42.7928,-80.9361,America/Toronto
+Thames Centre,43.03,-81.08,America/Toronto
+Mono,44.0167,-80.0667,America/Toronto
+Carleton Place,45.1333,-76.1333,America/Toronto
+Guelph/Eramosa,43.63,-80.22,America/Toronto
+Laurentian Valley,45.7681,-77.2239,America/Toronto
+Brockton,44.1667,-81.2167,America/Toronto
+Leeds and the Thousand Islands,44.45,-76.08,America/Toronto
+Central Elgin,42.7667,-81.1,America/Toronto
+Ramara,44.6333,-79.2167,America/Toronto
+Saugeen Shores,44.4333,-81.3667,America/Toronto
+Ingersoll,43.0392,-80.8836,America/Toronto
+Smiths Falls,44.9,-76.0167,America/Toronto
+South Stormont,45.0833,-74.9667,America/Toronto
+Elizabethtown-Kitley,44.7,-75.8833,America/Toronto
+Severn,44.75,-79.5167,America/Toronto
+Alfred and Plantagenet,45.5667,-74.9167,America/Toronto
+Grey Highlands,44.3333,-80.5,America/Toronto
+Temiskaming Shores,47.5167,-79.6833,America/Toronto
+Cavan Monaghan,44.2,-78.4667,America/Toronto
+Tay,44.7167,-79.7667,America/Toronto
+South Glengarry,45.2,-74.5833,America/Toronto
+Penetanguishene,44.7667,-79.9333,America/Toronto
+North Perth,43.73,-80.95,America/Toronto
+South Huron,43.32,-81.5,America/Toronto
+Trent Hills,44.3142,-77.8514,America/Toronto
+North Glengarry,45.3333,-74.7333,America/Toronto
+The Nation / La Nation,45.35,-75.0333,America/Toronto
+Rideau Lakes,44.6667,-76.2167,America/Toronto
+Mapleton,43.7358,-80.6681,America/Toronto
+West Grey,44.1833,-80.8167,America/Toronto
+North Dumfries,43.32,-80.38,America/Toronto
+Lambton Shores,43.1833,-81.9,America/Toronto
+South Dundas,44.9167,-75.2667,America/Toronto
+Gravenhurst,44.9167,-79.3667,America/Toronto
+Hamilton Township,44.054,-78.2164,America/Toronto
+Perth East,43.47,-80.95,America/Toronto
+Adjala-Tosorontio,44.1333,-79.9333,America/Toronto
+Meaford,44.58,-80.73,America/Toronto
+Norwich,42.9833,-80.6,America/Toronto
+Georgian Bluffs,44.65,-81.0333,America/Toronto
+Wellesley,43.55,-80.7167,America/Toronto
+North Dundas,45.0833,-75.35,America/Toronto
+Arnprior,45.4333,-76.35,America/Toronto
+Wellington North,43.9,-80.57,America/Toronto
+Elliot Lake,46.3833,-82.65,America/Toronto
+Kincardine,44.1667,-81.6333,America/Toronto
+Erin,43.7667,-80.0667,America/Toronto
+Brock,44.3167,-79.0833,America/Toronto
+Brighton,44.1222,-77.7642,America/Toronto
+Tiny,44.6833,-79.95,America/Toronto
+Hawkesbury,45.6,-74.6,America/Toronto
