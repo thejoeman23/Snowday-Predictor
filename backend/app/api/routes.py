@@ -9,8 +9,8 @@ router = APIRouter()
 # TODO: Connect predictions to database to reduce the number of API calls to the weather service
 
 @router.get("/predict")
-async def predict():
-    data = get_this_weeks_data(44.56, -80.93)
+async def predict(lat: float, lon: float):
+    data = get_this_weeks_data(lat, lon)
 
     features = data.drop(columns=["date", "snow_day"], errors="ignore")
     probabilities = model.predict_proba(features)[:, 1]
